@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Y@lla & Ishxo - December 31</title>
+    <title>Y@lla & Ishxo</title>
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Montserrat:wght@200;300;400&display=swap" rel="stylesheet">
     <style>
         * {
@@ -13,8 +13,8 @@
         }
         
         body {
-            background-color: #FFFFF0; /* Ivory ֆոն */
-            font-family: 'Montserrat', sans-serif;
+            background-color: #FAF9F6;
+            font-family: 'Cormorant Garamond', serif;
             min-height: 100vh;
             display: flex;
             justify-content: center;
@@ -24,11 +24,13 @@
         
         .container {
             background-color: #FFFFFF;
+            border-radius: 2px;
+            padding: 60px 50px;
             max-width: 500px;
             width: 100%;
-            padding: 70px 50px;
+            box-shadow: 0 2px 20px rgba(0, 0, 0, 0.04);
             text-align: center;
-            box-shadow: 0 15px 50px rgba(139, 115, 85, 0.08);
+            border: 1px solid #E8E4DC;
         }
         
         /* Login Screen */
@@ -37,81 +39,83 @@
         }
         
         .login-title {
-            font-family: 'Cormorant Garamond', serif;
-            color: #4A3728;
-            font-size: 2.2em;
+            color: #3D3D3D;
+            font-size: 1.8em;
             font-weight: 400;
-            letter-spacing: 5px;
-            margin-bottom: 10px;
+            margin-bottom: 8px;
+            letter-spacing: 4px;
         }
         
         .login-date {
             color: #8B7355;
-            font-size: 0.85em;
-            font-weight: 200;
-            letter-spacing: 3px;
-            margin-bottom: 60px;
+            font-size: 1em;
+            margin-bottom: 50px;
+            font-weight: 300;
+            letter-spacing: 2px;
+            font-family: 'Montserrat', sans-serif;
         }
         
         .input-group {
-            margin-bottom: 40px;
+            margin-bottom: 30px;
         }
         
         .input-group label {
             display: block;
-            color: #4A3728;
-            font-size: 0.75em;
-            font-weight: 300;
-            letter-spacing: 2px;
+            color: #5C5C5C;
+            font-size: 0.85em;
+            margin-bottom: 12px;
             text-transform: uppercase;
-            margin-bottom: 15px;
+            letter-spacing: 2px;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 300;
         }
         
         .input-group input {
             width: 100%;
-            padding: 16px 0;
-            font-size: 1.05em;
-            font-family: 'Cormorant Garamond', serif;
-            font-weight: 400;
-            border: none;
-            border-bottom: 1px solid #D4C5B9;
+            padding: 14px 18px;
+            font-size: 1em;
+            border: 1px solid #D4CFC4;
+            border-radius: 1px;
             text-align: center;
-            background-color: transparent;
-            color: #4A3728;
-            letter-spacing: 1px;
+            font-family: 'Cormorant Garamond', serif;
+            background-color: #FAFAFA;
+            transition: all 0.3s;
+            color: #3D3D3D;
         }
         
         .input-group input:focus {
             outline: none;
-            border-bottom-color: #8B7355;
+            border-color: #8B7355;
+            background-color: #FFFFFF;
         }
         
         .enter-btn {
-            background-color: transparent;
-            color: #4A3728;
-            border: 1px solid #4A3728;
-            padding: 15px 50px;
-            font-size: 0.75em;
-            font-weight: 300;
+            background-color: #3D3D3D;
+            color: #FFFFFF;
+            border: none;
+            padding: 14px 45px;
+            font-size: 0.9em;
             text-transform: uppercase;
-            letter-spacing: 3px;
             cursor: pointer;
+            border-radius: 1px;
+            font-weight: 400;
+            letter-spacing: 3px;
+            width: 100%;
             font-family: 'Montserrat', sans-serif;
             transition: all 0.3s;
         }
         
         .enter-btn:hover {
-            background-color: #4A3728;
-            color: #FFFFF0;
+            background-color: #8B7355;
         }
         
         .error-message {
             color: #A0522D;
-            margin-top: 30px;
-            font-size: 0.8em;
-            font-weight: 300;
+            margin-top: 20px;
+            font-size: 0.85em;
             min-height: 20px;
-            letter-spacing: 0.5px;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 300;
         }
         
         /* Invitation Screen */
@@ -121,89 +125,96 @@
         }
         
         .couple-photo {
-            width: 200px;
-            height: 200px;
+            width: 220px;
+            height: 220px;
             border-radius: 50%;
-            margin: 0 auto 40px;
+            margin: 0 auto 35px;
             object-fit: cover;
-            border: 1px solid #D4C5B9;
+            border: 1px solid #D4CFC4;
         }
         
         .couple-names {
-            font-family: 'Cormorant Garamond', serif;
-            color: #4A3728;
-            font-size: 2.8em;
-            font-weight: 400;
+            color: #3D3D3D;
+            font-size: 2.5em;
+            margin-bottom: 12px;
             letter-spacing: 6px;
-            margin-bottom: 15px;
+            font-weight: 400;
         }
         
         .divider {
-            width: 50px;
+            width: 60px;
             height: 1px;
-            background-color: #D4C5B9;
-            margin: 35px auto;
+            background-color: #D4CFC4;
+            margin: 30px auto;
         }
         
         .wedding-info {
-            color: #8B7355;
-            font-size: 0.9em;
-            font-weight: 200;
-            line-height: 2.4;
+            color: #5C5C5C;
+            font-size: 1.1em;
+            margin: 25px 0;
+            line-height: 1.8;
+            letter-spacing: 1px;
+            font-weight: 300;
+        }
+        
+        .guest-greeting {
+            margin: 40px 0;
+            padding: 30px 20px;
+            border-top: 1px solid #E8E4DC;
+            border-bottom: 1px solid #E8E4DC;
+        }
+        
+        .guest-greeting h2 {
+            color: #3D3D3D;
+            font-size: 1.6em;
+            margin-bottom: 8px;
             letter-spacing: 2px;
-            margin: 35px 0;
-        }
-        
-        .guest-welcome {
-            margin: 50px 0;
-            padding: 35px 25px;
-            border-top: 1px solid #E8E0D8;
-            border-bottom: 1px solid #E8E0D8;
-        }
-        
-        .guest-welcome h2 {
-            font-family: 'Cormorant Garamond', serif;
-            color: #4A3728;
-            font-size: 1.8em;
             font-weight: 400;
-            letter-spacing: 3px;
-            margin-bottom: 18px;
         }
         
-        .guest-welcome p {
+        .guest-greeting p {
             color: #8B7355;
-            font-size: 0.95em;
-            font-weight: 200;
-            line-height: 2;
-            letter-spacing: 0.5px;
+            font-size: 1em;
+            line-height: 1.6;
+            font-weight: 300;
+        }
+        
+        .invitation-text {
+            color: #5C5C5C;
+            font-size: 1.05em;
+            line-height: 1.8;
+            margin: 30px 0;
+            font-weight: 300;
         }
         
         .game-btn {
-            background-color: transparent;
-            color: #4A3728;
-            border: 1px solid #4A3728;
-            padding: 15px 45px;
-            font-size: 0.75em;
-            font-weight: 300;
+            background-color: #3D3D3D;
+            color: #FFFFFF;
+            border: none;
+            padding: 14px 40px;
+            font-size: 0.9em;
             text-transform: uppercase;
-            letter-spacing: 3px;
             cursor: pointer;
+            border-radius: 1px;
+            font-weight: 400;
+            letter-spacing: 3px;
+            margin-top: 25px;
             font-family: 'Montserrat', sans-serif;
             transition: all 0.3s;
-            margin-top: 35px;
         }
         
         .game-btn:hover {
-            background-color: #4A3728;
-            color: #FFFFF0;
+            background-color: #8B7355;
         }
         
         @keyframes fadeIn {
             from {
                 opacity: 0;
+                transform: translateY(15px);
             }
             to {
                 opacity: 1;
+                transform: translateY(0);
             }
         }
     </style>
@@ -212,12 +223,12 @@
     <div class="container">
         <!-- Login Screen -->
         <div class="login-screen" id="login-screen">
-            <h1 class="login-title">Y@lla & Ishxo</h1>
-            <p class="login-date">DECEMBER 31, 2026</p>
+            <h1 class="login-title">Y@LLA & ISHXO</h1>
+            <p class="login-date">31 • 12 • 2026</p>
             
             <div class="input-group">
-                <label for="name-input">Անուdelays Ազdelays</label>
-                <input type="text" id="name-input" placeholder="Օdelays՝ Christina Xachatryan">
+                <label for="name-input">Անուdelays Delays</label>
+                <input type="text" id="name-input" placeholder="Անուdelays Delays">
             </div>
             
             <button class="enter-btn" onclick="checkGuest()">Մdelays</button>
@@ -229,24 +240,26 @@
             <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=400&h=400&fit=crop" 
                  alt="Y@lla & Ishxo" 
                  class="couple-photo"
-                 onerror="this.src='https://via.placeholder.com/200x200/FFFFF0/4A3728?text=Y+%26+I'">
+                 onerror="this.src='https://via.placeholder.com/220x220/FAF9F6/3D3D3D?text=Y+%26+I'">
             
             <h1 class="couple-names">Y@lla & Ishxo</h1>
             
             <div class="divider"></div>
             
+            <div class="guest-greeting">
+                <h2 id="guest-greeting">Հdelays</h2>
+                <p id="guest-name">Guest</p>
+            </div>
+            
             <div class="wedding-info">
-                DECEMBER 31, 2026<br>
-                HAYRIK RESTAURANT<br>
-                WE AWAIT YOU WITH LOVE
+                Դdelays 31, 2026
             </div>
             
-            <div class="guest-welcome">
-                <h2 id="guest-name">DEAR GUEST</h2>
-                <p>Մdelays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays......
-            </div>
+            <p class="invitation-text">
+                Մdelays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays......
+            </p>
             
-            <button class="game-btn" onclick="startGame()">START</button>
+            <button class="game-btn" onclick="startGame()">Sdelays</button>
         </div>
     </div>
 
@@ -254,27 +267,27 @@
         const guestsDatabase = [
             {
                 displayName: "ANI AVAGYAN",
-                keywords: ["ani", "avagyan", "ավdelays", "ավdelays", "անdelays"]
+                keywords: ["ani", "avagyan", "ավdelays", "delays", "delays"]
             },
             {
                 displayName: "VLADIK XAZARYAN",
-                keywords: ["vladik", "vlad", "xazaryan", "khazaryan", "ghazaryan", "kazaryan", "ghazarian", "խdelays", "վdelays"]
+                keywords: ["vladik", "vlad", "xazaryan", "khazaryan", "ghazaryan", "kazaryan", "ghazarian", "delays", "delays", "delays"]
             },
             {
                 displayName: "ANUSH ARAQELYAN",
-                keywords: ["anush", "araqelyan", "arakelyan", "առdelays", "անdelays"]
+                keywords: ["anush", "araqelyan", "arakelyan", "delays", "delays"]
             },
             {
                 displayName: "LILIT SARGSYAN",
-                keywords: ["lilit", "lilo", "sargsyan", "սdelays", "լdelays"]
+                keywords: ["lilit", "lilo", "sargsyan", "delays", "delays", "delays"]
             },
             {
                 displayName: "KAREN STEPANYAN",
-                keywords: ["karen", "stepanyan", "սdelays", "կdelays"]
+                keywords: ["karen", "stepanyan", "delays", "delays"]
             },
             {
                 displayName: "CHRISTINA XACHATRYAN",
-                keywords: ["christina", "xachatryan", "khachatryan", "քdelays", "խdelays"]
+                keywords: ["christina", "xachatryan", "khachatryan", "delays", "delays"]
             }
         ];
         
@@ -292,7 +305,7 @@
             const errorMessage = document.getElementById('error-message');
             
             if (!input) {
-                errorMessage.innerText = 'Խdelays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays......
+                errorMessage.innerText = 'Խdelays delays delays delays';
                 return;
             }
             
@@ -322,9 +335,10 @@
             if (foundGuest && matchScore >= 3) {
                 document.getElementById('login-screen').style.display = 'none';
                 document.getElementById('invitation-screen').style.display = 'block';
+                document.getElementById('guest-greeting').innerText = 'Հdelays';
                 document.getElementById('guest-name').innerText = foundGuest.displayName;
             } else {
-                errorMessage.innerText = 'Կdelays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays......
+                errorMessage.innerText = 'Delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays';
             }
         }
         
@@ -335,7 +349,7 @@
         });
         
         function startGame() {
-            alert('Շdelays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays......
+            alert('Delays delays delays delays! 🎉');
         }
     </script>
 </body>
