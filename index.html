@@ -1,82 +1,177 @@
-<!DOCTYPE html>
-<html lang="hy">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Y@lla & Ishxo</title>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Montserrat:wght@200;300;400&display=swap" rel="stylesheet">
-<style>
-*{margin:0;padding:0;box-sizing:border-box}
-body{background:#FAF9F6;font-family:'Cormorant Garamond',serif;min-height:100vh;display:flex;justify-content:center;align-items:center;padding:20px}
-.box{background:#fff;border-radius:2px;padding:50px 30px;max-width:480px;width:100%;box-shadow:0 4px 30px rgba(0,0,0,.03);text-align:center;border:1px solid #E8E4DC}
-.lbl{color:#8B7355;font-size:.8em;text-transform:uppercase;letter-spacing:3px;margin-bottom:15px;font-family:'Montserrat',sans-serif;font-weight:300}
-.ttl{color:#3D3D3D;font-size:2em;font-weight:400;margin-bottom:10px;letter-spacing:4px}
-.dt{color:#8B7355;font-size:1.1em;margin-bottom:40px;font-weight:400;letter-spacing:2px;font-family:'Montserrat',sans-serif}
-.ig{margin-bottom:25px}
-.ig label{display:block;color:#5C5C5C;font-size:.85em;margin-bottom:10px;text-transform:uppercase;letter-spacing:1.5px;font-family:'Montserrat',sans-serif;font-weight:300}
-.ig input{width:100%;padding:14px;font-size:1em;border:1px solid #D4CFC4;border-radius:1px;text-align:center;font-family:'Cormorant Garamond',serif;background:#FAFAFA;color:#3D3D3D}
-.ig input:focus{outline:none;border-color:#8B7355;background:#fff}
-.btn{background:#3D3D3D;color:#fff;border:none;padding:14px;font-size:.85em;text-transform:uppercase;cursor:pointer;border-radius:1px;font-weight:400;letter-spacing:3px;width:100%;font-family:'Montserrat',sans-serif}
-.btn:hover{background:#8B7355}
-.err{color:#A0522D;margin-top:15px;font-size:.85em;font-family:'Montserrat',sans-serif;font-weight:300;min-height:20px}
-.inv{display:none;animation:fi .8s ease-in}
-.ph{width:180px;height:180px;border-radius:50%;margin:0 auto 25px;object-fit:cover;border:1px solid #D4CFC4}
-.cn{color:#3D3D3D;font-size:2.2em;margin-bottom:15px;letter-spacing:5px;font-weight:400}
-.dv{width:50px;height:1px;background:#D4CFC4;margin:20px auto}
-.gg{margin:25px 0;padding:20px;border-top:1px solid #E8E4DC;border-bottom:1px solid #E8E4DC}
-.gg h2{color:#3D3D3D;font-size:1.4em;margin-bottom:8px;letter-spacing:2px;font-weight:400}
-.gg p{color:#8B7355;font-size:1.2em;line-height:1.5;font-weight:500}
-.it{color:#5C5C5C;font-size:1.05em;line-height:1.8;margin:25px 0;font-weight:300}
-@keyframes fi{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
-</style>
-</head>
-<body>
-<div class="box">
-<div id="login">
-<p class="lbl">Engagement Invitation</p>
-<h1 class="ttl">Y@LLA & ISHXO</h1>
-<p class="dt">17.01.2027</p>
-<div class="ig">
-<label for="ni"></label>
-<input type="text" id="ni">
+{% comment %}
+  Cafe Menu Page Template
+  - Milky background with chocolate uppercase typography
+  - Mobile-first responsive design
+  - Category-based menu filtering
+{% endcomment %}
+
+<div class="cafe-menu-wrapper">
+  
+  {% comment %} Hero Section {% endcomment %}
+  <section class="cafe-hero">
+    <div class="cafe-hero-content">
+      <h1 class="cafe-title">{{ section.settings.title }}</h1>
+      <p class="cafe-subtitle">{{ section.settings.subtitle }}</p>
+    </div>
+  </section>
+
+  {% comment %} Menu Categories {% endcomment %}
+  <section class="cafe-menu-section">
+    <div class="menu-categories">
+      {% for block in section.blocks %}
+        {% if block.type == 'category' %}
+          <div class="menu-category" {{ block.shopify_attributes }}>
+            <h2 class="category-title">{{ block.settings.category_name }}</h2>
+            
+            <div class="menu-items">
+              {% for i in (1..block.settings.items_count) %}
+                {% assign item_name = 'item_' | append: i | append: '_name' %}
+                {% assign item_desc = 'item_' | append: i | append: '_desc' %}
+                {% assign item_price = 'item_' | append: i | append: '_price' %}
+                {% assign item_image = 'item_' | append: i | append: '_image' %}
+                
+                {% if block.settings[item_name] != blank %}
+                  <div class="menu-item">
+                    {% if block.settings[item_image] != blank %}
+                      <div class="menu-item-image">
+                        <img src="{{ block.settings[item_image] | image_url: width: 400 }}" 
+                             alt="{{ block.settings[item_name] }}"
+                             loading="lazy">
+                      </div>
+                    {% endif %}
+                    
+                    <div class="menu-item-details">
+                      <h3 class="item-name">{{ block.settings[item_name] }}</h3>
+                      <p class="item-description">{{ block.settings[item_desc] }}</p>
+                      <span class="item-price">{{ block.settings[item_price] }}</span>
+                    </div>
+                  </div>
+                {% endif %}
+              {% endfor %}
+            </div>
+          </div>
+        {% endif %}
+      {% endfor %}
+    </div>
+  </section>
+
 </div>
-<button class="btn" onclick="check()">Մուտք գործել</button>
-<p class="err" id="er"></p>
-</div>
-<div class="inv" id="inv">
-<img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=400&h=400&fit=crop" class="ph" onerror="this.src='https://via.placeholder.com/180x180/FAF9F6/3D3D3D?text=Y+%26+I'">
-<h1 class="cn">Y@lla & Ishxo</h1>
-<div class="dv"></div>
-<div class="gg">
-<h2>Հորգելի</h2>
-<p id="gn">Guest</p>
-</div>
-<p class="it" id="it"></p>
-<button class="btn" onclick="alert('🎉')">Սկսել Հրովիրոտոմսը</button>
-</div>
-</div>
-<script>
-const G=[
-{n:"CHRISTINA XACHATRYAN",k:["christina xachatryan","քրիստինա խաչատրյան","qristina xachatryan","christina khachatryan","քրիստինախաչատրյան","christinaxachatryan","xachatryan christina"]},
-{n:"VLADIK XAZARYAN",k:["vladik xazaryan","վլադիկ խազարյան","vlad xazaryan","vladik khazaryan","vladik ghazaryan","վլադիկխազարյան","vladikxazaryan"]},
-{n:"ANI AVAGYAN",k:["ani avagyan","անի ավագյան","aniavagyan","անիավագյան"]},
-{n:"LILIT SARGSYAN",k:["lilit sargsyan","լիլիտ սարգսյան","lilitsargsyan","լիլիտսարգսյան","lilo sargsyan","լիլո սարգսյան"]}
-];
-function nm(t){return t.toLowerCase().trim().replace(/\s+/g,' ').replace(/[.,!?]/g,'')}
-function check(){
-var i=nm(document.getElementById('ni').value);
-var e=document.getElementById('er');
-if(!i){e.textContent='Խնդրում ենք լրացնել Ձեր ոնուն ոզգոնունը';return}
-var f=null;
-for(var g of G){for(var k of g.k){if(nm(k)===i){f=g;break}}if(f)break}
-if(f){
-document.getElementById('login').style.display='none';
-document.getElementById('inv').style.display='block';
-document.getElementById('gn').textContent=f.n;
-document.getElementById('it').innerHTML='Մեզ հոմոր մեծ պոտիվ է Ձեզ տեսնել մեր կյոնքի ոմենոկորև օրը։<br>Սիրով կսպոսենք Ձեզ Հունվորի 17-ին։';
-}else{e.textContent='Կներեք, Ձեր ոնուն ոզգոնունը հյուրերի ցոնկում չէ։'}
+
+{% schema %}
+{
+  "name": "Cafe Menu",
+  "tag": "section",
+  "class": "cafe-menu-page",
+  "settings": [
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Page Title",
+      "default": "Our Menu"
+    },
+    {
+      "type": "text",
+      "id": "subtitle",
+      "label": "Subtitle",
+      "default": "Freshly prepared with love"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "category",
+      "name": "Menu Category",
+      "settings": [
+        {
+          "type": "text",
+          "id": "category_name",
+          "label": "Category Name",
+          "default": "Coffee"
+        },
+        {
+          "type": "range",
+          "id": "items_count",
+          "label": "Number of Items",
+          "min": 1,
+          "max": 10,
+          "step": 1,
+          "default": 3
+        },
+        {
+          "type": "text",
+          "id": "item_1_name",
+          "label": "Item 1 Name"
+        },
+        {
+          "type": "textarea",
+          "id": "item_1_desc",
+          "label": "Item 1 Description"
+        },
+        {
+          "type": "text",
+          "id": "item_1_price",
+          "label": "Item 1 Price"
+        },
+        {
+          "type": "image_picker",
+          "id": "item_1_image",
+          "label": "Item 1 Image"
+        },
+        {
+          "type": "text",
+          "id": "item_2_name",
+          "label": "Item 2 Name"
+        },
+        {
+          "type": "textarea",
+          "id": "item_2_desc",
+          "label": "Item 2 Description"
+        },
+        {
+          "type": "text",
+          "id": "item_2_price",
+          "label": "Item 2 Price"
+        },
+        {
+          "type": "image_picker",
+          "id": "item_2_image",
+          "label": "Item 2 Image"
+        },
+        {
+          "type": "text",
+          "id": "item_3_name",
+          "label": "Item 3 Name"
+        },
+        {
+          "type": "textarea",
+          "id": "item_3_desc",
+          "label": "Item 3 Description"
+        },
+        {
+          "type": "text",
+          "id": "item_3_price",
+          "label": "Item 3 Price"
+        },
+        {
+          "type": "image_picker",
+          "id": "item_3_image",
+          "label": "Item 3 Image"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Cafe Menu",
+      "blocks": [
+        {
+          "type": "category",
+          "settings": {
+            "category_name": "Coffee",
+            "items_count": 3
+          }
+        }
+      ]
+    }
+  ]
 }
-document.getElementById('ni').addEventListener('keypress',function(e){if(e.key==='Enter')check()});
-</script>
-</body>
-</html>
+{% endschema %}
