@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Anna & Davit - Wedding Game</title>
+    <title>Anna & Davit - December 31</title>
     <style>
         * {
             margin: 0;
@@ -21,134 +21,284 @@
             padding: 20px;
         }
         
-        .game-container {
+        .container {
             background-color: white;
             border-radius: 20px;
-            padding: 50px 40px;
-            max-width: 600px;
+            padding: 40px 30px;
+            max-width: 500px;
             width: 100%;
-            box-shadow: 0 10px 40px rgba(210, 105, 30, 0.15);
+            box-shadow: 0 10px 40px rgba(210, 105, 30, 0.2);
             text-align: center;
             border: 3px solid #D2691E;
+        }
+        
+        .couple-photo {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            margin: 0 auto 20px;
+            object-fit: cover;
+            border: 5px solid #D2691E;
+            box-shadow: 0 5px 15px rgba(210, 105, 30, 0.3);
         }
         
         .couple-names {
             color: #D2691E; /* Շոկոլադի գույն */
             text-transform: uppercase;
-            font-size: 2.5em;
+            font-size: 2.2em;
             margin-bottom: 10px;
             letter-spacing: 3px;
-        }
-        
-        .wedding-date {
-            color: #D2691E;
-            text-transform: uppercase;
-            font-size: 1.2em;
-            margin-bottom: 30px;
-            letter-spacing: 2px;
-        }
-        
-        .guest-greeting {
-            color: #D2691E;
-            text-transform: uppercase;
-            font-size: 1.8em;
-            margin: 30px 0;
-            padding: 20px;
-            background-color: #FFF8DC;
-            border-radius: 10px;
-            border: 2px dashed #D2691E;
-        }
-        
-        .game-question {
-            color: #D2691E;
-            text-transform: uppercase;
-            font-size: 1.3em;
-            margin: 25px 0 15px 0;
-        }
-        
-        .answer-buttons {
-            display: flex;
-            flex-direction: column;
-            gap: 10px;
-            margin-top: 20px;
-        }
-        
-        .answer-btn {
-            background-color: #FFF8DC;
-            color: #D2691E;
-            border: 2px solid #D2691E;
-            padding: 15px;
-            font-size: 1em;
-            text-transform: uppercase;
-            cursor: pointer;
-            border-radius: 8px;
-            transition: all 0.3s;
             font-weight: bold;
         }
         
-        .answer-btn:hover {
-            background-color: #D2691E;
-            color: white;
-        }
-        
-        .result {
-            margin-top: 20px;
-            font-size: 1.2em;
+        .wedding-info {
             color: #D2691E;
             text-transform: uppercase;
-            font-weight: bold;
+            font-size: 1.1em;
+            margin: 20px 0;
+            line-height: 1.8;
+            letter-spacing: 1px;
         }
         
         .heart {
             color: #D2691E;
-            font-size: 2em;
-            margin: 10px 0;
+            font-size: 1.8em;
+            margin: 15px 0;
+        }
+        
+        .login-section {
+            margin-top: 30px;
+            padding: 25px;
+            background-color: #FFF8DC;
+            border-radius: 15px;
+            border: 2px dashed #D2691E;
+        }
+        
+        .login-section h3 {
+            color: #D2691E;
+            text-transform: uppercase;
+            font-size: 1.1em;
+            margin-bottom: 15px;
+            letter-spacing: 1px;
+        }
+        
+        .login-section input {
+            width: 100%;
+            padding: 14px;
+            font-size: 1em;
+            border: 2px solid #D2691E;
+            border-radius: 8px;
+            margin-bottom: 12px;
+            text-align: center;
+            font-family: 'Georgia', serif;
+        }
+        
+        .login-section input:focus {
+            outline: none;
+            border-color: #A0522D;
+        }
+        
+        .login-section button {
+            background-color: #D2691E;
+            color: white;
+            border: none;
+            padding: 14px 40px;
+            font-size: 1em;
+            text-transform: uppercase;
+            cursor: pointer;
+            border-radius: 8px;
+            font-weight: bold;
+            letter-spacing: 2px;
+            width: 100%;
+            font-family: 'Georgia', serif;
+        }
+        
+        .login-section button:hover {
+            background-color: #A0522D;
+        }
+        
+        .error-message {
+            color: #B22222;
+            margin-top: 15px;
+            font-size: 0.9em;
+            min-height: 20px;
+        }
+        
+        .welcome-section {
+            display: none;
+            margin-top: 30px;
+            padding: 30px;
+            background-color: #FFF8DC;
+            border-radius: 15px;
+            border: 2px solid #D2691E;
+        }
+        
+        .welcome-section h2 {
+            color: #D2691E;
+            text-transform: uppercase;
+            font-size: 1.5em;
+            margin-bottom: 15px;
+            letter-spacing: 2px;
+        }
+        
+        .welcome-section p {
+            color: #D2691E;
+            font-size: 1.1em;
+            line-height: 1.6;
+        }
+        
+        .game-start-btn {
+            background-color: #D2691E;
+            color: white;
+            border: none;
+            padding: 14px 30px;
+            font-size: 1em;
+            text-transform: uppercase;
+            cursor: pointer;
+            border-radius: 8px;
+            font-weight: bold;
+            letter-spacing: 2px;
+            margin-top: 20px;
+            font-family: 'Georgia', serif;
+        }
+        
+        .game-start-btn:hover {
+            background-color: #A0522D;
         }
     </style>
 </head>
 <body>
-    <div class="game-container">
-        <div class="heart">♥ ♥ ♥</div>
+    <div class="container">
+        <!-- Զույգի նկար (փոխարինիր քո նկարի հղումով) -->
+        <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=400&h=400&fit=crop" 
+             alt="Anna & Davit" 
+             class="couple-photo"
+             onerror="this.src='https://via.placeholder.com/200x200/FFF8DC/D2691E?text=A+%26+D'">
+        
         <h1 class="couple-names">Anna & Davit</h1>
-        <p class="wedding-date">December 31, 2026</p>
         
-        <div class="guest-greeting">
-            Dear <span id="guest-name">GUEST</span>,<br>
-            Welcome to our wedding game!
+        <div class="heart">♥</div>
+        
+        <div class="wedding-info">
+            Դեկտեմբերի 31<br>
+            Հայրիկ Ռեստորան<br>
+            Սիրով Կսպասենք
         </div>
         
-        <p class="game-question">Question 1: Where did Anna and Davit first meet?</p>
-        
-        <div class="answer-buttons">
-            <button class="answer-btn" onclick="showResult(this, false)">At a concert</button>
-            <button class="answer-btn" onclick="showResult(this, true)">At university</button>
-            <button class="answer-btn" onclick="showResult(this, false)">Through friends</button>
-            <button class="answer-btn" onclick="showResult(this, false)">Online</button>
+        <!-- Մուտքի հատված -->
+        <div class="login-section" id="login-section">
+            <h3>Խնդրում ենք լրացնել Ձեր անուն ազգանունը</h3>
+            <input type="text" id="name-input" placeholder="Օրինակ՝ Ani Avagyan">
+            <button onclick="checkGuest()">Մուտք գործել</button>
+            <p class="error-message" id="error-message"></p>
         </div>
         
-        <p class="result" id="result"></p>
+        <!-- Ողջույնի հատված (թաքնված սկզբում) -->
+        <div class="welcome-section" id="welcome-section">
+            <h2 id="welcome-name">Dear Guest</h2>
+            <p>Շնորհակալություն, որ միանում եք մեր ուրախությանը։<br>
+            Սիրով կսպասենք Ձեզ Դեկտեմբերի 31-ին։</p>
+            <button class="game-start-btn" onclick="startGame()">Սկսել Հրավիրատոմսը</button>
+        </div>
     </div>
 
     <script>
-        // Կարդալ URL-ից ?guest=... պարամետրը
-        const urlParams = new URLSearchParams(window.location.search);
-        const rawName = urlParams.get('guest');
-        
-        // Եթե անուն կա, ցուցադրել այն, հակառակ դեպքում՝ "GUEST"
-        const guestName = rawName ? decodeURIComponent(rawName) : 'GUEST';
-        document.getElementById('guest-name').innerText = guestName.toUpperCase();
-        
-        // Պատասխանի ստուգում
-        function showResult(button, isCorrect) {
-            const result = document.getElementById('result');
-            if (isCorrect) {
-                result.innerText = '✓ Correct, ' + guestName.toUpperCase() + '! You know us well!';
-                button.style.backgroundColor = '#D2691E';
-                button.style.color = 'white';
-            } else {
-                result.innerText = '✗ Not quite, ' + guestName.toUpperCase() + '. Try again!';
-                button.style.backgroundColor = '#FFE4E1';
+        // Հյուրերի ցանկը՝ յուրաքանչյուրի համար բոլոր հնարավոր տարբերակներով
+        // Կարող ես ավելացնել մնացած 75 հյուրերին նույն ձևաչափով
+        const guestsDatabase = [
+            {
+                displayName: "ANI AVAGYAN",
+                aliases: [
+                    "ani avagyan", "ani", "avagyan", "անի ավագյան", "անի", "ավագյան",
+                    "անի աւագեան", "անիաւագեան", "անիավագյան", "aniavagyan", "avagyanani"
+                ]
+            },
+            {
+                displayName: "VLADIK XAZARYAN",
+                aliases: [
+                    "vladik xazaryan", "vladik khazaryan", "vladik", "xazaryan", "khazaryan",
+                    "վլադիկ խազարյան", "վլադիկ", "խազարյան", "վլադիկխազարյան", "vladikxazaryan"
+                ]
+            },
+            {
+                displayName: "ANUSH ARAQELYAN",
+                aliases: [
+                    "anush araqelyan", "anush arakelyan", "anush", "araqelyan", "arakelyan",
+                    "անուշ առաքելյան", "անուշ", "առաքելյան", "անուշառաքելյան", "anusharaqelyan"
+                ]
+            },
+            {
+                displayName: "LILIT SARGSYAN",
+                aliases: [
+                    "lilit sargsyan", "lilit", "sargsyan", "լիլիտ սարգսյան", "լիլիտ", "սարգսյան",
+                    "լիլիտսարգսյան", "lilitsargsyan", "lilo", "լիլո"
+                ]
+            },
+            {
+                displayName: "KAREN STEPANYAN",
+                aliases: [
+                    "karen stepanyan", "karen", "stepanyan", "կարեն ստեփանյան", "կարեն", "ստեփանյան",
+                    "կարենստեփանյան", "karenstepanyan"
+                ]
             }
+            // Այստեղ ավելացրու մնացած 75 հյուրերին նույն ձևաչափով
+        ];
+        
+        // Տեքստի մաքրում՝ համեմատության համար
+        function normalizeText(text) {
+            return text
+                .toLowerCase()
+                .trim()
+                .replace(/\s+/g, ' ')  // Բազմակի բացատները դարձնել մեկ
+                .replace(/[.,!?]/g, '');  // Հեռացնել կետադրությունը
+        }
+        
+        // Հյուրի ստուգում
+        function checkGuest() {
+            const inputRaw = document.getElementById('name-input').value;
+            const input = normalizeText(inputRaw);
+            const errorMessage = document.getElementById('error-message');
+            
+            if (!input) {
+                errorMessage.innerText = 'Խնդրում ենք լրացնել Ձեր անունը';
+                return;
+            }
+            
+            // Փնտրել հյուրին ցանկում
+            let foundGuest = null;
+            
+            for (const guest of guestsDatabase) {
+                for (const alias of guest.aliases) {
+                    if (normalizeText(alias) === input) {
+                        foundGuest = guest;
+                        break;
+                    }
+                }
+                if (foundGuest) break;
+            }
+            
+            if (foundGuest) {
+                // Հյուրը գտնվեց՝ ցուցադրել ողջույնը
+                document.getElementById('login-section').style.display = 'none';
+                document.getElementById('welcome-section').style.display = 'block';
+                document.getElementById('welcome-name').innerText = foundGuest.displayName;
+            } else {
+                // Հյուրը չգտնվեց
+                errorMessage.innerText = 'Կներեք, Ձեր անունը հյուրերի ցանկում չէ։ Խնդրում ենք ստուգել գրությունը։';
+            }
+        }
+        
+        // Enter սեղմելիս նույնպես աշխատի
+        document.getElementById('name-input').addEventListener('keypress', function(e) {
+            if (e.key === 'Enter') {
+                checkGuest();
+            }
+        });
+        
+        // Խաղը սկսելու ֆունկցիա (կարող ես այստեղ ավելացնել քո խաղի կոդը)
+        function startGame() {
+            alert('Շուտով կսկսվի խաղը! 🎉');
+            // Այստեղ կարող ես ավելացնել խաղի տրամաբանությունը
         }
     </script>
 </body>
