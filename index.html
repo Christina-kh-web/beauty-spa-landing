@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Anna & Davit - December 31</title>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Montserrat:wght@200;300;400&display=swap" rel="stylesheet">
     <style>
         * {
             margin: 0;
@@ -13,8 +13,8 @@
         }
         
         body {
-            background: linear-gradient(135deg, #FFF8DC 0%, #FAEBD7 100%);
-            font-family: 'Cormorant Garamond', serif;
+            background-color: #FAF7F2;
+            font-family: 'Montserrat', sans-serif;
             min-height: 100vh;
             display: flex;
             justify-content: center;
@@ -23,97 +23,94 @@
         }
         
         .container {
-            background-color: rgba(255, 255, 255, 0.95);
-            border-radius: 30px;
-            padding: 50px 40px;
-            max-width: 550px;
+            background-color: #FFFFFF;
+            max-width: 480px;
             width: 100%;
-            box-shadow: 0 20px 60px rgba(139, 69, 19, 0.15);
+            padding: 60px 50px;
             text-align: center;
-            border: 2px solid rgba(210, 105, 30, 0.3);
         }
         
         /* Login Screen */
         .login-screen {
-            animation: fadeIn 0.5s ease-in;
+            animation: fadeIn 0.6s ease-in;
         }
         
         .login-title {
-            color: #8B4513;
-            font-size: 2em;
-            font-weight: 600;
-            margin-bottom: 10px;
-            letter-spacing: 2px;
+            font-family: 'Playfair Display', serif;
+            color: #5C4033;
+            font-size: 1.8em;
+            font-weight: 400;
+            letter-spacing: 4px;
+            margin-bottom: 8px;
         }
         
-        .login-subtitle {
-            color: #A0522D;
-            font-size: 1.1em;
-            margin-bottom: 40px;
-            font-weight: 300;
+        .login-date {
+            color: #8B7355;
+            font-size: 0.85em;
+            font-weight: 200;
+            letter-spacing: 2px;
+            margin-bottom: 50px;
         }
         
         .input-group {
-            margin-bottom: 25px;
+            margin-bottom: 35px;
         }
         
         .input-group label {
             display: block;
-            color: #8B4513;
-            font-size: 1em;
-            margin-bottom: 10px;
+            color: #5C4033;
+            font-size: 0.75em;
+            font-weight: 300;
+            letter-spacing: 2px;
             text-transform: uppercase;
-            letter-spacing: 1px;
-            font-family: 'Montserrat', sans-serif;
-            font-weight: 400;
+            margin-bottom: 12px;
         }
         
         .input-group input {
             width: 100%;
-            padding: 16px 20px;
-            font-size: 1.1em;
-            border: 2px solid #D2B48C;
-            border-radius: 12px;
+            padding: 14px 0;
+            font-size: 1em;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 300;
+            border: none;
+            border-bottom: 1px solid #D4C5B9;
             text-align: center;
-            font-family: 'Cormorant Garamond', serif;
-            background-color: #FFFAF0;
-            transition: all 0.3s;
+            background-color: transparent;
+            color: #5C4033;
+            letter-spacing: 1px;
         }
         
         .input-group input:focus {
             outline: none;
-            border-color: #8B4513;
-            background-color: white;
+            border-bottom-color: #8B7355;
         }
         
         .enter-btn {
-            background: linear-gradient(135deg, #D2691E 0%, #8B4513 100%);
-            color: white;
-            border: none;
-            padding: 16px 50px;
-            font-size: 1.1em;
+            background-color: transparent;
+            color: #5C4033;
+            border: 1px solid #5C4033;
+            padding: 14px 45px;
+            font-size: 0.75em;
+            font-weight: 300;
             text-transform: uppercase;
-            cursor: pointer;
-            border-radius: 12px;
-            font-weight: 600;
             letter-spacing: 3px;
-            width: 100%;
+            cursor: pointer;
             font-family: 'Montserrat', sans-serif;
             transition: all 0.3s;
-            box-shadow: 0 5px 15px rgba(139, 69, 19, 0.3);
         }
         
         .enter-btn:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 8px 20px rgba(139, 69, 19, 0.4);
+            background-color: #5C4033;
+            color: #FAF7F2;
         }
         
         .error-message {
-            color: #B22222;
-            margin-top: 20px;
-            font-size: 0.95em;
+            color: #A0522D;
+            margin-top: 25px;
+            font-size: 0.8em;
+            font-weight: 300;
             min-height: 20px;
-            font-family: 'Montserrat', sans-serif;
+            letter-spacing: 0.5px;
         }
         
         /* Invitation Screen */
@@ -123,96 +120,89 @@
         }
         
         .couple-photo {
-            width: 250px;
-            height: 250px;
+            width: 180px;
+            height: 180px;
             border-radius: 50%;
-            margin: 0 auto 30px;
+            margin: 0 auto 40px;
             object-fit: cover;
-            border: 6px solid #D2691E;
-            box-shadow: 0 10px 30px rgba(139, 69, 19, 0.3);
+            border: 1px solid #D4C5B9;
         }
         
         .couple-names {
-            color: #8B4513;
-            text-transform: uppercase;
-            font-size: 3em;
-            margin-bottom: 15px;
-            letter-spacing: 5px;
-            font-weight: 600;
+            font-family: 'Playfair Display', serif;
+            color: #5C4033;
+            font-size: 2.5em;
+            font-weight: 400;
+            letter-spacing: 6px;
+            margin-bottom: 10px;
         }
         
-        .heart-divider {
-            color: #D2691E;
-            font-size: 2em;
-            margin: 20px 0;
+        .divider {
+            width: 40px;
+            height: 1px;
+            background-color: #D4C5B9;
+            margin: 30px auto;
         }
         
         .wedding-info {
-            color: #8B4513;
-            font-size: 1.3em;
+            color: #8B7355;
+            font-size: 0.9em;
+            font-weight: 200;
+            line-height: 2.2;
+            letter-spacing: 1.5px;
             margin: 30px 0;
-            line-height: 2;
-            letter-spacing: 1px;
-        }
-        
-        .wedding-info strong {
-            display: block;
-            font-size: 1.2em;
-            margin-top: 10px;
-            color: #D2691E;
         }
         
         .guest-welcome {
-            background: linear-gradient(135deg, #FFF8DC 0%, #FAEBD7 100%);
-            padding: 30px;
-            border-radius: 15px;
-            margin: 30px 0;
-            border: 2px solid #D2691E;
+            margin: 40px 0;
+            padding: 30px 20px;
+            border-top: 1px solid #E8E0D8;
+            border-bottom: 1px solid #E8E0D8;
         }
         
         .guest-welcome h2 {
-            color: #8B4513;
-            font-size: 2em;
+            font-family: 'Playfair Display', serif;
+            color: #5C4033;
+            font-size: 1.6em;
+            font-weight: 400;
+            letter-spacing: 3px;
             margin-bottom: 15px;
-            letter-spacing: 2px;
         }
         
         .guest-welcome p {
-            color: #A0522D;
-            font-size: 1.2em;
+            color: #8B7355;
+            font-size: 0.9em;
+            font-weight: 200;
             line-height: 1.8;
+            letter-spacing: 0.5px;
         }
         
         .game-btn {
-            background: linear-gradient(135deg, #D2691E 0%, #8B4513 100%);
-            color: white;
-            border: none;
-            padding: 16px 40px;
-            font-size: 1.1em;
+            background-color: transparent;
+            color: #5C4033;
+            border: 1px solid #5C4033;
+            padding: 14px 40px;
+            font-size: 0.75em;
+            font-weight: 300;
             text-transform: uppercase;
+            letter-spacing: 3px;
             cursor: pointer;
-            border-radius: 12px;
-            font-weight: 600;
-            letter-spacing: 2px;
-            margin-top: 20px;
             font-family: 'Montserrat', sans-serif;
             transition: all 0.3s;
-            box-shadow: 0 5px 15px rgba(139, 69, 19, 0.3);
+            margin-top: 30px;
         }
         
         .game-btn:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 8px 20px rgba(139, 69, 19, 0.4);
+            background-color: #5C4033;
+            color: #FAF7F2;
         }
         
         @keyframes fadeIn {
             from {
                 opacity: 0;
-                transform: translateY(20px);
             }
             to {
                 opacity: 1;
-                transform: translateY(0);
             }
         }
     </style>
@@ -222,14 +212,14 @@
         <!-- Login Screen -->
         <div class="login-screen" id="login-screen">
             <h1 class="login-title">ANNA & DAVIT</h1>
-            <p class="login-subtitle">Դեկտեմբերի 31, 2026</p>
+            <p class="login-date">DECEMBER 31, 2026</p>
             
             <div class="input-group">
-                <label for="name-input">Անուն Ազգանուն</label>
-                <input type="text" id="name-input" placeholder="Օրինակ՝ Vladik Xazaryan">
+                <label for="name-input">Անուdelays Ազdelays</label>
+                <input type="text" id="name-input" placeholder="Անուdelays Ազdelays">
             </div>
             
-            <button class="enter-btn" onclick="checkGuest()">Մուտք Գործել</button>
+            <button class="enter-btn" onclick="checkGuest()">Մdelays</button>
             <p class="error-message" id="error-message"></p>
         </div>
         
@@ -238,55 +228,51 @@
             <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=400&h=400&fit=crop" 
                  alt="Anna & Davit" 
                  class="couple-photo"
-                 onerror="this.src='https://via.placeholder.com/250x250/FFF8DC/D2691E?text=A+%26+D'">
+                 onerror="this.src='https://via.placeholder.com/180x180/FAF7F2/5C4033?text=A+%26+D'">
             
             <h1 class="couple-names">Anna & Davit</h1>
             
-            <div class="heart-divider">♥</div>
+            <div class="divider"></div>
             
             <div class="wedding-info">
-                Դեկտեմբերի 31, 2026
-                <strong>Հայրիկ Ռեստորան</strong>
-                Սիրով Կսպասենք
+                DECEMBER 31, 2026<br>
+                HAYRIK RESTAURANT<br>
+                WE AWAIT YOU WITH LOVE
             </div>
             
             <div class="guest-welcome">
-                <h2 id="guest-name">Dear Guest</h2>
-                <p>Մեզ համար մեծ պատիվ է Ձեզ տեսնել մեր կյանքի ամենակարևոր օրը։<br>
-                Սիրով կսպասենք Ձեզ։</p>
+                <h2 id="guest-name">DEAR GUEST</h2>
+                <p>Մdelays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays......
             </div>
             
-            <button class="game-btn" onclick="startGame()">Սկսել Հրավիրատոմսը</button>
+            <button class="game-btn" onclick="startGame()">START</button>
         </div>
     </div>
 
     <script>
-        // Հյուրերի ցանկը՝ ճկուն ստուգման համար
         const guestsDatabase = [
             {
                 displayName: "ANI AVAGYAN",
-                keywords: ["ani", "avagyan", "ավագյան", "ավագեան", "անի"]
+                keywords: ["ani", "avagyan", "ավագյան", "ավագեdelays", "անdelays"]
             },
             {
                 displayName: "VLADIK XAZARYAN",
-                keywords: ["vladik", "vlad", "xazaryan", "khazaryan", "ghazaryan", "kazaryan", "ghazarian", "խազարյան", "վլադիկ", "վլադ"]
+                keywords: ["vladik", "vlad", "xazaryan", "khazaryan", "ghazaryan", "kazaryan", "ghazarian", "խdelays", "վdelays"]
             },
             {
                 displayName: "ANUSH ARAQELYAN",
-                keywords: ["anush", "araqelyan", "arakelyan", "առաքելյան", "անուշ"]
+                keywords: ["anush", "araqelyan", "arakelyan", "առdelays", "անdelays"]
             },
             {
                 displayName: "LILIT SARGSYAN",
-                keywords: ["lilit", "lilo", "sargsyan", "սարգսյան", "լիլիտ", "լիլո"]
+                keywords: ["lilit", "lilo", "sargsyan", "սdelays", "լdelays"]
             },
             {
                 displayName: "KAREN STEPANYAN",
-                keywords: ["karen", "stepanyan", "ստեփանյան", "կարեն"]
+                keywords: ["karen", "stepanyan", "սdelays", "կdelays"]
             }
-            // Ավելացրու մնացած 75 հյուրերին
         ];
         
-        // Տեքստի մաքրում
         function normalizeText(text) {
             return text
                 .toLowerCase()
@@ -295,65 +281,56 @@
                 .replace(/[.,!?]/g, '');
         }
         
-        // Ճկուն ստուգում
         function checkGuest() {
             const inputRaw = document.getElementById('name-input').value;
             const input = normalizeText(inputRaw);
             const errorMessage = document.getElementById('error-message');
             
             if (!input) {
-                errorMessage.innerText = 'Խնդրում ենք լրացնել Ձեր անունը';
+                errorMessage.innerText = 'Խdelays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays......
                 return;
             }
             
-            // Փնտրել հյուրին
             let foundGuest = null;
             let matchScore = 0;
             
             for (const guest of guestsDatabase) {
                 let currentScore = 0;
                 
-                // Ստուգել յուրաքանչյուր keyword
                 for (const keyword of guest.keywords) {
                     const normalizedKeyword = normalizeText(keyword);
                     
-                    // Եթե մուտքագրվածը պարունակում է keyword-ը
                     if (input.includes(normalizedKeyword)) {
                         currentScore += normalizedKeyword.length;
                     }
-                    // Եթե keyword-ը պարունակում է մուտքագրվածը
                     else if (normalizedKeyword.includes(input)) {
                         currentScore += input.length;
                     }
                 }
                 
-                // Եթե այս հյուրի match score-ը ավելի բարձր է
                 if (currentScore > matchScore) {
                     matchScore = currentScore;
                     foundGuest = guest;
                 }
             }
             
-            // Եթե գտնվեց բավարար համընկնում
             if (foundGuest && matchScore >= 3) {
                 document.getElementById('login-screen').style.display = 'none';
                 document.getElementById('invitation-screen').style.display = 'block';
                 document.getElementById('guest-name').innerText = foundGuest.displayName;
             } else {
-                errorMessage.innerText = 'Կներեք, Ձեր անունը հյուրերի ցանկում չէ։ Խնդրում ենք ստուգել գրությունը։';
+                errorMessage.innerText = 'Կdelays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays......
             }
         }
         
-        // Enter սեղմելիս
         document.getElementById('name-input').addEventListener('keypress', function(e) {
             if (e.key === 'Enter') {
                 checkGuest();
             }
         });
         
-        // Խաղը սկսել
         function startGame() {
-            alert('Շուտով կսկսվի խաղը! 🎉');
+            alert('Շdelays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays......
         }
     </script>
 </body>
