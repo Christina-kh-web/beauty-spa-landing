@@ -6,14 +6,10 @@
     <title>Y@lla & Ishxo</title>
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Montserrat:wght@200;300;400&display=swap" rel="stylesheet">
     <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
         
         body {
-            background-color: #FAF9F6; /* Ivory ֆոն */
+            background-color: #FAF9F6;
             font-family: 'Cormorant Garamond', serif;
             min-height: 100vh;
             display: flex;
@@ -25,22 +21,17 @@
         .container {
             background-color: #FFFFFF;
             border-radius: 2px;
-            padding: 60px 40px;
-            max-width: 500px;
+            padding: 50px 30px;
+            max-width: 480px;
             width: 100%;
             box-shadow: 0 4px 30px rgba(0, 0, 0, 0.03);
             text-align: center;
             border: 1px solid #E8E4DC;
         }
         
-        /* Login Screen */
-        .login-screen {
-            animation: fadeIn 0.6s ease-in;
-        }
-        
         .engagement-label {
             color: #8B7355;
-            font-size: 0.85em;
+            font-size: 0.8em;
             text-transform: uppercase;
             letter-spacing: 3px;
             margin-bottom: 15px;
@@ -50,40 +41,38 @@
         
         .login-title {
             color: #3D3D3D;
-            font-size: 2.2em;
+            font-size: 2em;
             font-weight: 400;
             margin-bottom: 10px;
-            letter-spacing: 5px;
+            letter-spacing: 4px;
         }
         
         .login-date {
             color: #8B7355;
-            font-size: 1em;
-            margin-bottom: 50px;
+            font-size: 0.95em;
+            margin-bottom: 40px;
             font-weight: 300;
             letter-spacing: 2px;
             font-family: 'Montserrat', sans-serif;
         }
         
-        .input-group {
-            margin-bottom: 30px;
-        }
+        .input-group { margin-bottom: 25px; }
         
         .input-group label {
             display: block;
             color: #5C5C5C;
             font-size: 0.85em;
-            margin-bottom: 12px;
+            margin-bottom: 10px;
             text-transform: uppercase;
-            letter-spacing: 2px;
+            letter-spacing: 1.5px;
             font-family: 'Montserrat', sans-serif;
             font-weight: 300;
         }
         
         .input-group input {
             width: 100%;
-            padding: 14px 18px;
-            font-size: 1.05em;
+            padding: 14px;
+            font-size: 1em;
             border: 1px solid #D4CFC4;
             border-radius: 1px;
             text-align: center;
@@ -103,8 +92,8 @@
             background-color: #3D3D3D;
             color: #FFFFFF;
             border: none;
-            padding: 14px 45px;
-            font-size: 0.9em;
+            padding: 14px;
+            font-size: 0.85em;
             text-transform: uppercase;
             cursor: pointer;
             border-radius: 1px;
@@ -115,60 +104,53 @@
             transition: all 0.3s;
         }
         
-        .enter-btn:hover {
-            background-color: #8B7355;
-        }
+        .enter-btn:hover { background-color: #8B7355; }
         
         .error-message {
             color: #A0522D;
-            margin-top: 20px;
+            margin-top: 15px;
             font-size: 0.85em;
-            min-height: 20px;
             font-family: 'Montserrat', sans-serif;
             font-weight: 300;
         }
         
-        /* Invitation Screen */
-        .invitation-screen {
-            display: none;
-            animation: fadeIn 0.8s ease-in;
-        }
+        .invitation-screen { display: none; animation: fadeIn 0.8s ease-in; }
         
         .couple-photo {
-            width: 200px;
-            height: 200px;
+            width: 180px;
+            height: 180px;
             border-radius: 50%;
-            margin: 0 auto 30px;
+            margin: 0 auto 25px;
             object-fit: cover;
             border: 1px solid #D4CFC4;
         }
         
         .couple-names {
             color: #3D3D3D;
-            font-size: 2.5em;
+            font-size: 2.2em;
             margin-bottom: 15px;
-            letter-spacing: 6px;
+            letter-spacing: 5px;
             font-weight: 400;
         }
         
         .divider {
-            width: 60px;
+            width: 50px;
             height: 1px;
             background-color: #D4CFC4;
-            margin: 25px auto;
+            margin: 20px auto;
         }
         
         .guest-greeting {
-            margin: 30px 0;
-            padding: 25px 20px;
+            margin: 25px 0;
+            padding: 20px;
             border-top: 1px solid #E8E4DC;
             border-bottom: 1px solid #E8E4DC;
         }
         
         .guest-greeting h2 {
             color: #3D3D3D;
-            font-size: 1.4em;
-            margin-bottom: 10px;
+            font-size: 1.3em;
+            margin-bottom: 8px;
             letter-spacing: 2px;
             font-weight: 400;
         }
@@ -176,15 +158,15 @@
         .guest-greeting p {
             color: #8B7355;
             font-size: 1.1em;
-            line-height: 1.6;
+            line-height: 1.5;
             font-weight: 400;
         }
         
         .invitation-text {
             color: #5C5C5C;
-            font-size: 1.05em;
-            line-height: 1.8;
-            margin: 30px 0;
+            font-size: 1em;
+            line-height: 1.7;
+            margin: 25px 0;
             font-weight: 300;
         }
         
@@ -192,37 +174,28 @@
             background-color: #3D3D3D;
             color: #FFFFFF;
             border: none;
-            padding: 14px 40px;
-            font-size: 0.9em;
+            padding: 14px 30px;
+            font-size: 0.85em;
             text-transform: uppercase;
             cursor: pointer;
             border-radius: 1px;
             font-weight: 400;
-            letter-spacing: 3px;
-            margin-top: 20px;
+            letter-spacing: 2px;
+            margin-top: 15px;
             font-family: 'Montserrat', sans-serif;
             transition: all 0.3s;
         }
         
-        .game-btn:hover {
-            background-color: #8B7355;
-        }
+        .game-btn:hover { background-color: #8B7355; }
         
         @keyframes fadeIn {
-            from {
-                opacity: 0;
-                transform: translateY(15px);
-            }
-            to {
-                opacity: 1;
-                transform: translateY(0);
-            }
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
         }
     </style>
 </head>
 <body>
     <div class="container">
-        <!-- Login Screen -->
         <div class="login-screen" id="login-screen">
             <p class="engagement-label">Engagement Invitation</p>
             <h1 class="login-title">Y@LLA & ISHXO</h1>
@@ -237,15 +210,13 @@
             <p class="error-message" id="error-message"></p>
         </div>
         
-        <!-- Invitation Screen -->
         <div class="invitation-screen" id="invitation-screen">
             <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=400&h=400&fit=crop" 
                  alt="Y@lla & Ishxo" 
                  class="couple-photo"
-                 onerror="this.src='https://via.placeholder.com/200x200/FAF9F6/3D3D3D?text=Y+%26+I'">
+                 onerror="this.src='https://via.placeholder.com/180x180/FAF9F6/3D3D3D?text=Y+%26+I'">
             
             <h1 class="couple-names">Y@lla & Ishxo</h1>
-            
             <div class="divider"></div>
             
             <div class="guest-greeting">
@@ -263,42 +234,27 @@
     </div>
 
     <script>
-        // Հյուրերի ցանկը։ Այստեղ կարող եք ավելացնել բոլոր 80 հյուրերին։
-        // Christina Xachatryan-ը ավելացված է և կաշխատի ցանկացած գրելաձևով։
         const guestsDatabase = [
             {
-                displayName: "ANI AVAGYAN",
-                keywords: ["ani", "avagyan", "ավագյան", "անի"]
+                displayName: "CHRISTINA XACHATRYAN",
+                keywords: ["christina", "xachatryan", "khachatryan", "խաչատրյան", "քրիստինա"]
             },
             {
                 displayName: "VLADIK XAZARYAN",
                 keywords: ["vladik", "vlad", "xazaryan", "khazaryan", "ghazaryan", "kazaryan", "ghazarian", "խազարյան", "վլադիկ", "վլադ"]
             },
             {
-                displayName: "ANUSH ARAQELYAN",
-                keywords: ["anush", "araqelyan", "arakelyan", "առաքելյան", "անուշ"]
+                displayName: "ANI AVAGYAN",
+                keywords: ["ani", "avagyan", "ավագյան", "անի"]
             },
             {
                 displayName: "LILIT SARGSYAN",
                 keywords: ["lilit", "lilo", "sargsyan", "սարգսյան", "լիլիտ", "լիլո"]
-            },
-            {
-                displayName: "KAREN STEPANYAN",
-                keywords: ["karen", "stepanyan", "ստեփանյան", "կարեն"]
-            },
-            {
-                displayName: "CHRISTINA XACHATRYAN",
-                keywords: ["christina", "xachatryan", "khachatryan", "խաչատրյան", "քրիստինա"]
             }
-            // Այստեղ ավելացրեք մնացած հյուրերին նույն ձևաչափով
         ];
         
         function normalizeText(text) {
-            return text
-                .toLowerCase()
-                .trim()
-                .replace(/\s+/g, ' ')
-                .replace(/[.,!?]/g, '');
+            return text.toLowerCase().trim().replace(/\s+/g, ' ').replace(/[.,!?]/g, '');
         }
         
         function checkGuest() {
@@ -316,18 +272,14 @@
             
             for (const guest of guestsDatabase) {
                 let currentScore = 0;
-                
                 for (const keyword of guest.keywords) {
                     const normalizedKeyword = normalizeText(keyword);
-                    
                     if (input.includes(normalizedKeyword)) {
                         currentScore += normalizedKeyword.length;
-                    }
-                    else if (normalizedKeyword.includes(input)) {
+                    } else if (normalizedKeyword.includes(input)) {
                         currentScore += input.length;
                     }
                 }
-                
                 if (currentScore > matchScore) {
                     matchScore = currentScore;
                     foundGuest = guest;
@@ -344,9 +296,7 @@
         }
         
         document.getElementById('name-input').addEventListener('keypress', function(e) {
-            if (e.key === 'Enter') {
-                checkGuest();
-            }
+            if (e.key === 'Enter') checkGuest();
         });
         
         function startGame() {
