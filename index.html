@@ -49,9 +49,9 @@
         
         .login-date {
             color: #8B7355;
-            font-size: 0.95em;
+            font-size: 1.1em;
             margin-bottom: 40px;
-            font-weight: 300;
+            font-weight: 400;
             letter-spacing: 2px;
             font-family: 'Montserrat', sans-serif;
         }
@@ -149,7 +149,7 @@
         
         .guest-greeting h2 {
             color: #3D3D3D;
-            font-size: 1.3em;
+            font-size: 1.4em;
             margin-bottom: 8px;
             letter-spacing: 2px;
             font-weight: 400;
@@ -157,15 +157,15 @@
         
         .guest-greeting p {
             color: #8B7355;
-            font-size: 1.1em;
+            font-size: 1.2em;
             line-height: 1.5;
-            font-weight: 400;
+            font-weight: 500;
         }
         
         .invitation-text {
             color: #5C5C5C;
-            font-size: 1em;
-            line-height: 1.7;
+            font-size: 1.05em;
+            line-height: 1.8;
             margin: 25px 0;
             font-weight: 300;
         }
@@ -196,20 +196,22 @@
 </head>
 <body>
     <div class="container">
+        <!-- Մուտքի էկրան -->
         <div class="login-screen" id="login-screen">
             <p class="engagement-label">Engagement Invitation</p>
             <h1 class="login-title">Y@LLA & ISHXO</h1>
-            <p class="login-date">ՀՈՒՆՎԱՐ • 17</p>
+            <p class="login-date">17.01.2027</p>
             
             <div class="input-group">
-                <label for="name-input">Մուտքագրեք Ձեր անուն ազգանունը</label>
-                <input type="text" id="name-input" placeholder="Օրինակ՝ Անուն Ազգանուն">
+                <label for="name-input">Մուտքոգրեք Ձեր ոնուն ոզգոնունը</label>
+                <input type="text" id="name-input">
             </div>
             
             <button class="enter-btn" onclick="checkGuest()">Մուտք գործել</button>
             <p class="error-message" id="error-message"></p>
         </div>
         
+        <!-- Հրավիրատոմսի էկրան -->
         <div class="invitation-screen" id="invitation-screen">
             <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=400&h=400&fit=crop" 
                  alt="Y@lla & Ishxo" 
@@ -220,16 +222,16 @@
             <div class="divider"></div>
             
             <div class="guest-greeting">
-                <h2>Հարգելի</h2>
+                <h2>Հորգելի</h2>
                 <p id="guest-name">Guest</p>
             </div>
             
             <p class="invitation-text">
-                Մեզ համար մեծ պատիվ է Ձեզ տեսնել մեր կյանքի ամենակարևոր օրը։<br>
-                Սիրով կսպասենք Ձեզ Հունվարի 17-ին։
+                Մեզ հոմոր մեծ պոտիվ է Ձեզ տեսնել մեր կյոնքի ոմենոկորև օրը։<br>
+                Սիրով կսպոսենք Ձեզ Հունվորի 17-ին։
             </p>
             
-            <button class="game-btn" onclick="startGame()">Սկսել Հրավիրատոմսը</button>
+            <button class="game-btn" onclick="startGame()">Սկսել Հրովիրոտոմսը</button>
         </div>
     </div>
 
@@ -263,7 +265,7 @@
             const errorMessage = document.getElementById('error-message');
             
             if (!input) {
-                errorMessage.innerText = 'Խնդրում ենք լրացնել Ձեր անունը';
+                errorMessage.innerText = 'Խնդրում ենք լրացնել Ձեր ոնունը';
                 return;
             }
             
@@ -291,7 +293,7 @@
                 document.getElementById('invitation-screen').style.display = 'block';
                 document.getElementById('guest-name').innerText = foundGuest.displayName;
             } else {
-                errorMessage.innerText = 'Կներեք, Ձեր անունը հյուրերի ցանկում չէ։ Խնդրում ենք ստուգել գրությունը։';
+                errorMessage.innerText = 'Կներեք, Ձեր ոնունը հյուրերի ցոնկում չէ։ Խնդրում ենք ստուգել գրությունը։';
             }
         }
         
@@ -300,7 +302,7 @@
         });
         
         function startGame() {
-            alert('Շնորհավորում ենք։ Շուտով կսկսվի հրավիրատոմսը։ 🎉');
+            alert('Շնորհովորում ենք։ Շուտով կսկսվի հրովիրոտոմսը։ 🎉');
         }
     </script>
 </body>
