@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="hy">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -13,7 +13,7 @@
         }
         
         body {
-            background-color: #FAF9F6;
+            background-color: #FAF9F6; /* Ivory ֆոն */
             font-family: 'Cormorant Garamond', serif;
             min-height: 100vh;
             display: flex;
@@ -25,10 +25,10 @@
         .container {
             background-color: #FFFFFF;
             border-radius: 2px;
-            padding: 60px 50px;
+            padding: 60px 40px;
             max-width: 500px;
             width: 100%;
-            box-shadow: 0 2px 20px rgba(0, 0, 0, 0.04);
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.03);
             text-align: center;
             border: 1px solid #E8E4DC;
         }
@@ -38,12 +38,22 @@
             animation: fadeIn 0.6s ease-in;
         }
         
+        .engagement-label {
+            color: #8B7355;
+            font-size: 0.85em;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            margin-bottom: 15px;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 300;
+        }
+        
         .login-title {
             color: #3D3D3D;
-            font-size: 1.8em;
+            font-size: 2.2em;
             font-weight: 400;
-            margin-bottom: 8px;
-            letter-spacing: 4px;
+            margin-bottom: 10px;
+            letter-spacing: 5px;
         }
         
         .login-date {
@@ -73,7 +83,7 @@
         .input-group input {
             width: 100%;
             padding: 14px 18px;
-            font-size: 1em;
+            font-size: 1.05em;
             border: 1px solid #D4CFC4;
             border-radius: 1px;
             text-align: center;
@@ -125,10 +135,10 @@
         }
         
         .couple-photo {
-            width: 220px;
-            height: 220px;
+            width: 200px;
+            height: 200px;
             border-radius: 50%;
-            margin: 0 auto 35px;
+            margin: 0 auto 30px;
             object-fit: cover;
             border: 1px solid #D4CFC4;
         }
@@ -136,7 +146,7 @@
         .couple-names {
             color: #3D3D3D;
             font-size: 2.5em;
-            margin-bottom: 12px;
+            margin-bottom: 15px;
             letter-spacing: 6px;
             font-weight: 400;
         }
@@ -145,38 +155,29 @@
             width: 60px;
             height: 1px;
             background-color: #D4CFC4;
-            margin: 30px auto;
-        }
-        
-        .wedding-info {
-            color: #5C5C5C;
-            font-size: 1.1em;
-            margin: 25px 0;
-            line-height: 1.8;
-            letter-spacing: 1px;
-            font-weight: 300;
+            margin: 25px auto;
         }
         
         .guest-greeting {
-            margin: 40px 0;
-            padding: 30px 20px;
+            margin: 30px 0;
+            padding: 25px 20px;
             border-top: 1px solid #E8E4DC;
             border-bottom: 1px solid #E8E4DC;
         }
         
         .guest-greeting h2 {
             color: #3D3D3D;
-            font-size: 1.6em;
-            margin-bottom: 8px;
+            font-size: 1.4em;
+            margin-bottom: 10px;
             letter-spacing: 2px;
             font-weight: 400;
         }
         
         .guest-greeting p {
             color: #8B7355;
-            font-size: 1em;
+            font-size: 1.1em;
             line-height: 1.6;
-            font-weight: 300;
+            font-weight: 400;
         }
         
         .invitation-text {
@@ -198,7 +199,7 @@
             border-radius: 1px;
             font-weight: 400;
             letter-spacing: 3px;
-            margin-top: 25px;
+            margin-top: 20px;
             font-family: 'Montserrat', sans-serif;
             transition: all 0.3s;
         }
@@ -223,15 +224,16 @@
     <div class="container">
         <!-- Login Screen -->
         <div class="login-screen" id="login-screen">
+            <p class="engagement-label">Engagement Invitation</p>
             <h1 class="login-title">Y@LLA & ISHXO</h1>
-            <p class="login-date">31 • 12 • 2026</p>
+            <p class="login-date">ՀՈՒՆՎԱՐ • 17</p>
             
             <div class="input-group">
-                <label for="name-input">Անուdelays Delays</label>
-                <input type="text" id="name-input" placeholder="Անուdelays Delays">
+                <label for="name-input">Մուտքագրեք Ձեր անուն ազգանունը</label>
+                <input type="text" id="name-input" placeholder="Օրինակ՝ Անուն Ազգանուն">
             </div>
             
-            <button class="enter-btn" onclick="checkGuest()">Մdelays</button>
+            <button class="enter-btn" onclick="checkGuest()">Մուտք գործել</button>
             <p class="error-message" id="error-message"></p>
         </div>
         
@@ -240,55 +242,55 @@
             <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=400&h=400&fit=crop" 
                  alt="Y@lla & Ishxo" 
                  class="couple-photo"
-                 onerror="this.src='https://via.placeholder.com/220x220/FAF9F6/3D3D3D?text=Y+%26+I'">
+                 onerror="this.src='https://via.placeholder.com/200x200/FAF9F6/3D3D3D?text=Y+%26+I'">
             
             <h1 class="couple-names">Y@lla & Ishxo</h1>
             
             <div class="divider"></div>
             
             <div class="guest-greeting">
-                <h2 id="guest-greeting">Հdelays</h2>
+                <h2>Հարգելի</h2>
                 <p id="guest-name">Guest</p>
             </div>
             
-            <div class="wedding-info">
-                Դdelays 31, 2026
-            </div>
-            
             <p class="invitation-text">
-                Մdelays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays......
+                Մեզ համար մեծ պատիվ է Ձեզ տեսնել մեր կյանքի ամենակարևոր օրը։<br>
+                Սիրով կսպասենք Ձեզ Հունվարի 17-ին։
             </p>
             
-            <button class="game-btn" onclick="startGame()">Sdelays</button>
+            <button class="game-btn" onclick="startGame()">Սկսել Հրավիրատոմսը</button>
         </div>
     </div>
 
     <script>
+        // Հյուրերի ցանկը։ Այստեղ կարող եք ավելացնել բոլոր 80 հյուրերին։
+        // Christina Xachatryan-ը ավելացված է և կաշխատի ցանկացած գրելաձևով։
         const guestsDatabase = [
             {
                 displayName: "ANI AVAGYAN",
-                keywords: ["ani", "avagyan", "ավdelays", "delays", "delays"]
+                keywords: ["ani", "avagyan", "ավագյան", "անի"]
             },
             {
                 displayName: "VLADIK XAZARYAN",
-                keywords: ["vladik", "vlad", "xazaryan", "khazaryan", "ghazaryan", "kazaryan", "ghazarian", "delays", "delays", "delays"]
+                keywords: ["vladik", "vlad", "xazaryan", "khazaryan", "ghazaryan", "kazaryan", "ghazarian", "խազարյան", "վլադիկ", "վլադ"]
             },
             {
                 displayName: "ANUSH ARAQELYAN",
-                keywords: ["anush", "araqelyan", "arakelyan", "delays", "delays"]
+                keywords: ["anush", "araqelyan", "arakelyan", "առաքելյան", "անուշ"]
             },
             {
                 displayName: "LILIT SARGSYAN",
-                keywords: ["lilit", "lilo", "sargsyan", "delays", "delays", "delays"]
+                keywords: ["lilit", "lilo", "sargsyan", "սարգսյան", "լիլիտ", "լիլո"]
             },
             {
                 displayName: "KAREN STEPANYAN",
-                keywords: ["karen", "stepanyan", "delays", "delays"]
+                keywords: ["karen", "stepanyan", "ստեփանյան", "կարեն"]
             },
             {
                 displayName: "CHRISTINA XACHATRYAN",
-                keywords: ["christina", "xachatryan", "khachatryan", "delays", "delays"]
+                keywords: ["christina", "xachatryan", "khachatryan", "խաչատրյան", "քրիստինա"]
             }
+            // Այստեղ ավելացրեք մնացած հյուրերին նույն ձևաչափով
         ];
         
         function normalizeText(text) {
@@ -305,7 +307,7 @@
             const errorMessage = document.getElementById('error-message');
             
             if (!input) {
-                errorMessage.innerText = 'Խdelays delays delays delays';
+                errorMessage.innerText = 'Խնդրում ենք լրացնել Ձեր անունը';
                 return;
             }
             
@@ -335,10 +337,9 @@
             if (foundGuest && matchScore >= 3) {
                 document.getElementById('login-screen').style.display = 'none';
                 document.getElementById('invitation-screen').style.display = 'block';
-                document.getElementById('guest-greeting').innerText = 'Հdelays';
                 document.getElementById('guest-name').innerText = foundGuest.displayName;
             } else {
-                errorMessage.innerText = 'Delays delays delays delays delays delays delays delays delays delays delays delays delays delays delays';
+                errorMessage.innerText = 'Կներեք, Ձեր անունը հյուրերի ցանկում չէ։ Խնդրում ենք ստուգել գրությունը։';
             }
         }
         
@@ -349,7 +350,7 @@
         });
         
         function startGame() {
-            alert('Delays delays delays delays! 🎉');
+            alert('Շնորհավորում ենք։ Շուտով կսկսվի հրավիրատոմսը։ 🎉');
         }
     </script>
 </body>
